@@ -17,5 +17,5 @@
 - Own inventory/export queries explicitly filter the signed-in owner; shared boxes appear in a separate list to avoid contaminating private inventory.
 - Downloadable box documents are escaped, self-contained HTML snapshots without photos; native device sharing never connects a developer-owned external account.
 - Login preserves only allowlisted local box destinations across password and Google OAuth sign-in to prevent open redirects.
-- The login uses two columns on wider screens and stacks on phones, keeping information with the existing box icon separate from the unchanged sign-in controls to preserve usability.
+- The login uses shared grid rows for headers and top-aligned cards on wider screens and stacks on phones, with the existing box icon centered above both columns to keep alignment independent of text height.
 - Signed-in pages live under `src/routes/_authenticated/` (client-only gate); `/` redirects to `/cajas` or `/auth`.

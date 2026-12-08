@@ -87,12 +87,10 @@ function AuthPage() {
   }
 
   return (
-    <div className="relative mx-auto grid min-h-screen max-w-6xl grid-cols-1 items-center gap-10 px-5 py-8 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] md:gap-12 md:px-8 md:py-12 lg:gap-20">
-      <section className="min-w-0" aria-label="Información de Muda Fácil">
-      <div className="mb-6">
-        <div className="mb-5 h-24">
-          <img src="/icon-192.png" alt="Caja de mudanza de Muda Fácil" width={96} height={96} fetchPriority="high" className="absolute left-1/2 h-24 w-24 -translate-x-1/2 rounded-2xl" />
-        </div>
+    <div className="mx-auto grid min-h-screen max-w-6xl grid-cols-1 content-center items-start gap-6 px-5 py-8 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] md:gap-x-12 md:px-8 md:py-12 lg:gap-x-20">
+      <img src="/icon-192.png" alt="Caja de mudanza de Muda Fácil" width={96} height={96} fetchPriority="high" className="mx-auto h-24 w-24 rounded-2xl md:col-span-2 md:row-start-1" />
+      <section className="min-w-0 md:contents" aria-label="Información de Muda Fácil">
+      <div className="mb-6 md:col-start-1 md:row-start-2 md:mb-0">
         <span className="stamp mb-4 inline-block">Este lado arriba ↑</span>
         <h1 className="font-display text-5xl font-extrabold leading-[0.95]">Mudanza<br />en cajas</h1>
         <p className="mt-3 text-lg text-muted-foreground">
@@ -100,7 +98,7 @@ function AuthPage() {
         </p>
       </div>
 
-      <div className="box-card mb-6">
+      <div className="box-card mb-6 md:col-start-1 md:row-start-3 md:mb-0">
         <p className="mb-3 flex items-center gap-2 font-display text-xl font-extrabold">
           <Sparkles className="h-5 w-5 text-primary" /> Qué hace la app
         </p>
@@ -129,9 +127,12 @@ function AuthPage() {
 
       </section>
 
-      <section className="w-full min-w-0 md:mx-auto md:max-w-md" aria-labelledby="auth-heading">
-      <h2 id="auth-heading" className="mb-5 font-display text-3xl font-extrabold">{sent ? "Confirma tu cuenta" : mode === "login" ? "Entra en Muda Fácil" : "Crea tu cuenta"}</h2>
+      <section className="w-full min-w-0 md:contents" aria-labelledby="auth-heading">
+      <div className="mb-5 md:col-start-2 md:row-start-2 md:mb-0 md:self-end">
+      <h2 id="auth-heading" className="font-display text-3xl font-extrabold">{sent ? "Confirma tu cuenta" : mode === "login" ? "Entra en Muda Fácil" : "Crea tu cuenta"}</h2>
       {search.redirect !== "/cajas" && <p className="mb-4 font-semibold">Entra con el correo autorizado para abrir la caja compartida.</p>}
+      </div>
+      <div className="min-w-0 md:col-start-2 md:row-start-3">
       {sent ? (
         <div className="box-card">
           <p className="text-lg font-semibold">Revisa tu correo</p>
@@ -171,6 +172,7 @@ function AuthPage() {
       <p className="mt-6 text-center text-sm text-muted-foreground">
         Gratis, sin anuncios. Se puede instalar en la pantalla de inicio del móvil.
       </p>
+      </div>
       </section>
     </div>
   );
