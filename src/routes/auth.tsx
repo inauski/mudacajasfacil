@@ -87,10 +87,12 @@ function AuthPage() {
   }
 
   return (
-    <div className="mx-auto grid min-h-screen max-w-6xl grid-cols-1 items-center gap-10 px-5 py-8 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] md:gap-12 md:px-8 md:py-12 lg:gap-20">
+    <div className="relative mx-auto grid min-h-screen max-w-6xl grid-cols-1 items-center gap-10 px-5 py-8 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] md:gap-12 md:px-8 md:py-12 lg:gap-20">
       <section className="min-w-0" aria-label="Información de Muda Fácil">
       <div className="mb-6">
-        <img src="/icon-192.png" alt="Caja de mudanza de Muda Fácil" width={96} height={96} fetchPriority="high" className="mb-5 h-24 w-24 rounded-2xl" />
+        <div className="mb-5 h-24">
+          <img src="/icon-192.png" alt="Caja de mudanza de Muda Fácil" width={96} height={96} fetchPriority="high" className="absolute left-1/2 h-24 w-24 -translate-x-1/2 rounded-2xl" />
+        </div>
         <span className="stamp mb-4 inline-block">Este lado arriba ↑</span>
         <h1 className="font-display text-5xl font-extrabold leading-[0.95]">Mudanza<br />en cajas</h1>
         <p className="mt-3 text-lg text-muted-foreground">
