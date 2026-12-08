@@ -87,8 +87,10 @@ function AuthPage() {
   }
 
   return (
-    <div className="mx-auto flex min-h-screen max-w-md flex-col px-5 py-10">
+    <div className="mx-auto grid min-h-screen max-w-6xl grid-cols-1 items-center gap-10 px-5 py-8 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] md:gap-12 md:px-8 md:py-12 lg:gap-20">
+      <section className="min-w-0" aria-label="Información de Muda Fácil">
       <div className="mb-6">
+        <img src="/icon-192.png" alt="Caja de mudanza de Muda Fácil" width={96} height={96} fetchPriority="high" className="mb-5 h-24 w-24 rounded-2xl" />
         <span className="stamp mb-4 inline-block">Este lado arriba ↑</span>
         <h1 className="font-display text-5xl font-extrabold leading-[0.95]">Mudanza<br />en cajas</h1>
         <p className="mt-3 text-lg text-muted-foreground">
@@ -123,6 +125,10 @@ function AuthPage() {
         </p>
       </div>
 
+      </section>
+
+      <section className="w-full min-w-0 md:mx-auto md:max-w-md" aria-labelledby="auth-heading">
+      <h2 id="auth-heading" className="mb-5 font-display text-3xl font-extrabold">{sent ? "Confirma tu cuenta" : mode === "login" ? "Entra en Muda Fácil" : "Crea tu cuenta"}</h2>
       {search.redirect !== "/cajas" && <p className="mb-4 font-semibold">Entra con el correo autorizado para abrir la caja compartida.</p>}
       {sent ? (
         <div className="box-card">
@@ -163,6 +169,7 @@ function AuthPage() {
       <p className="mt-6 text-center text-sm text-muted-foreground">
         Gratis, sin anuncios. Se puede instalar en la pantalla de inicio del móvil.
       </p>
+      </section>
     </div>
   );
 }
