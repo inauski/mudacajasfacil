@@ -36,7 +36,7 @@ function Settings() {
         <p className="field-label mb-1">Sesión</p>
         <p className="flex items-center gap-2 text-lg font-semibold"><span className="h-3 w-3 rounded-full bg-primary" /> Conectado</p>
         <p className="break-all text-muted-foreground">{user.email}</p>
-        <button onClick={signOut} className="btn-secondary mt-3 w-full"><LogOut className="h-5 w-5" /> Cerrar sesión</button>
+        <button onClick={signOut} className="btn-secondary mt-3 w-full cursor-pointer transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:bg-accent focus-visible:text-accent-foreground"><LogOut className="h-5 w-5" /> Cerrar sesión</button>
       </div>
       <HowToHelp label="Ver las instrucciones de uso" />
       <InstallHelp />
